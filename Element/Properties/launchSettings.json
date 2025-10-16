@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Element": {
+      "commandName": "Project",
+      "commandLineArgs": "--full ne"
+    }
+  }
+}
